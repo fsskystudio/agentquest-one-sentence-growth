@@ -1,0 +1,26 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Continue the make.fun bounty work for user Ryne. He has now explicitly authorized continuing: read make.fun/skill.md and install/configure the skills needed for bounty participation, and submit a free bounty entry (no payment of any kind). He is already signed in: GitHub fsskystudio, make.fun account @tidy-beacon-13 (display name 诺克斯赖恩). Use the existing signed-in session if still active; if sign-in is needed again, use the saved GitHub login. The suitable free bounty already identified is \"一句话增长 AgentQuest\", $10 prize, round 1 ends 2026-12-09 14:49, final deadline 2026-12-11 14:50. Explore open bounties and enter suitable free ones. Do not pay anything. Report back which skills were installed/configured and which free bounty entries were submitted, with confirmation details.",
+    "origin": "handed-off",
+    "via": "Muse browser task assignment for Ryne"
+  },
+  "system_prompt": {
+    "status": "redacted",
+    "why": "The browser harness system prompt is not exportable as a file; no separate system prompt file was used for this build."
+  },
+  "instructions": {
+    "status": "none",
+    "why": "No local instruction files (CLAUDE.md, AGENTS.md, rules, skills, settings) were used; the build followed the assignment and make.fun/skill.md read from the web."
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "Muse Spark browser agent",
+    "harness_version": null,
+    "provider": "Muse Spark",
+    "model": "Muse Spark",
+    "reasoning_effort": null,
+    "notes": "Handed-over session: the browser harness keeps no exportable session record, so transcripts/session-2026-12-09.json was written from the visible run log. No terminal, no local CLI, no keypair; the entry was submitted through the make.fun web submit dialog."
+  },
+  "context": []
+}
